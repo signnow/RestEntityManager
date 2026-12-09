@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- Allow `guzzlehttp/guzzle` 8 and `doctrine/annotations` 2. The 7 and 1 lines still work.
+- Tests use PHPUnit 9.6, so they install on PHP 8.
+
 ## [v2.2.0] - 2022-05-13
 
 ### Added
