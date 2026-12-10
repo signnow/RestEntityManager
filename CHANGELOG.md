@@ -10,7 +10,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Allow `guzzlehttp/guzzle` 8 and `doctrine/annotations` 2. The 7 and 1 lines still work.
-- Tests use PHPUnit 9.6, so they install on PHP 8.
 
 ## [v2.2.0] - 2022-05-13
 
