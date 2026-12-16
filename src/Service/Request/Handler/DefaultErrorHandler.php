@@ -22,7 +22,9 @@ class DefaultErrorHandler implements ErrorHandlerInterface
     public function handle(Exception $exception): Error
     {
         $error = new Error();
-        $error->setResponse(($exception instanceof RequestException) ? $exception->getResponse() : null);
+        // Guzzle 8 has getResponse() only on ResponseException. Guzzle 7 has it on RequestException.
+        $hasResponse = $exception instanceof RequestException && method_exists($exception, 'getResponse');
+        $error->setResponse($hasResponse ? $exception->getResponse() : null);
         $error->setMessage($exception->getMessage());
         
         return $error;
